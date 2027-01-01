@@ -1,0 +1,47 @@
+ring_id,family,size,why_it_is_recoverable
+R01,"two crews, one bridge",9,Crew one: one phone and two SIMs for 4 strangers. Crew two: one account for 5 strangers. One SIM from crew one appears once in crew two.
+R02,"one branch, one odd amount",9,9 people from 9 cities ask for exactly 34600 rupees into branch BARB0708660 on two days running. No shared ids.
+R03,slow drip,7,"One payout account for 7 strangers in 7 different cities, about one a week or fortnight. A self-help group would share one PIN."
+R04,clockwork script,11,"Web applications for 25000 rupees exactly every 11 minutes, 11 in a row, from different cities. No shared ids, apart from the blank web phone id."
+R05,hidden in a shop's queue,6,"Same shop phone as many honest customers, but these 6 people with different surnames, half of them from other cities, are paid into one account within six days."
+R06,clockwork script,6,"Web applications for 12000 rupees exactly every 11 minutes, 6 in a row, from different cities. No shared ids, apart from the blank web phone id."
+R07,"one person, rewritten",4,"Same PIN, the same name in different spellings, and a birthday that is equal or one slip away, each time with a new phone, SIM and account."
+R08,"one branch, one odd amount",8,8 people from 8 cities ask for exactly 12600 rupees into branch PUNB0227564 on one day. No shared ids.
+R09,clockwork script,14,"Web applications for 35000 rupees exactly every 13 minutes, 14 in a row, from different cities. No shared ids, apart from the blank web phone id."
+R10,"one person, rewritten",5,"Same PIN, the same name in different spellings, and a birthday that is equal or one slip away, each time with a new phone, SIM and account."
+R11,rotating chain,12,"Follow the ids: each application shares a phone, SIM or account with the next, between strangers in different cities. One member also used a busy shop phone; its SIM and account still tie it to the ring."
+R12,stepped birthdays,5,"5 applicants in PIN 800047, applying in birthday order, each born exactly 1 day(s) after the last. No shared ids."
+R13,"one branch, one odd amount",7,7 people from 7 cities ask for exactly 7600 rupees into branch UTIB0257088 on two days running. No shared ids.
+R14,rotating chain,9,"Follow the ids: each application shares a phone, SIM or account with the next, between strangers in different cities."
+R15,rotating chain,10,"Follow the ids: each application shares a phone, SIM or account with the next, between strangers in different cities. One member also used a busy shop phone; its SIM and account still tie it to the ring."
+R16,rotating chain,7,"Follow the ids: each application shares a phone, SIM or account with the next, between strangers in different cities. One member also used a busy shop phone; its SIM and account still tie it to the ring."
+R17,stepped birthdays,9,"9 applicants in PIN 400022, applying in birthday order, each born exactly 7 day(s) after the last. No shared ids."
+R18,slow drip,8,"One payout account for 8 strangers in 8 different cities, about one a week or fortnight. A self-help group would share one PIN."
+R19,stepped birthdays,6,"6 applicants in PIN 201030, applying in birthday order, each born exactly 2 day(s) after the last. No shared ids."
+R20,hidden in a shop's queue,5,"Same shop phone as many honest customers, but these 5 people with different surnames, half of them from other cities, are paid into one account within six days."
+R21,hidden in a shop's queue,9,"Same shop phone as many honest customers, but these 9 people with different surnames, half of them from other cities, are paid into two accounts, joined by a shared SIM within six days."
+R22,hidden in a shop's queue,8,"Same shop phone as many honest customers, but these 8 people with different surnames, half of them from other cities, are paid into one account within six days."
+R23,"one branch, one odd amount",5,5 people from 5 cities ask for exactly 9800 rupees into branch PUNB0819379 on two days running. No shared ids.
+R24,slow drip,11,"One payout account for 11 strangers in 11 different cities, about one a week or fortnight. A self-help group would share one PIN."
+R25,slow drip,10,"One payout account for 10 strangers in 10 different cities, about one a week or fortnight. A self-help group would share one PIN."
+R26,"one branch, one odd amount",12,12 people from 12 cities ask for exactly 20400 rupees into branch PUNB0802899 on one day. No shared ids.
+R27,stepped birthdays,7,"7 applicants in PIN 208085, applying in birthday order, each born exactly 1 day(s) after the last. No shared ids."
+R28,"one person, rewritten",6,"Same PIN, the same name in different spellings, and a birthday that is equal or one slip away, each time with a new phone, SIM and account."
+R29,"one person, rewritten",8,"Same PIN, the same name in different spellings, and a birthday that is equal or one slip away, each time with a new phone, SIM and account."
+R30,stepped birthdays,8,"8 applicants in PIN 201007, applying in birthday order, each born exactly 5 day(s) after the last. No shared ids."
+R31,clockwork script,7,"Web applications for 17700 rupees exactly every 7 minutes, 7 in a row, from different cities. No shared ids, apart from the blank web phone id."
+R32,clockwork script,8,"Web applications for 18000 rupees exactly every 23 minutes, 8 in a row, from different cities. No shared ids, apart from the blank web phone id."
+R33,"one person, rewritten",7,"Same PIN, the same name in different spellings, and a birthday that is equal or one slip away, each time with a new phone, SIM and account."
+R34,"two crews, one bridge",16,Crew one: one phone and two SIMs for 9 strangers. Crew two: one account for 7 strangers. One SIM from crew one appears once in crew two.
+R35,"one branch, one odd amount",5,5 people from 5 cities ask for exactly 11100 rupees into branch CNRB0357536 on two days running. No shared ids.
+R36,stepped birthdays,6,"6 applicants in PIN 641058, applying in birthday order, each born exactly 3 day(s) after the last. No shared ids."
+R37,"two crews, one bridge",11,Crew one: one phone and two SIMs for 6 strangers. Crew two: one account for 5 strangers. One SIM from crew one appears once in crew two.
+R38,rotating chain,6,"Follow the ids: each application shares a phone, SIM or account with the next, between strangers in different cities."
+R39,rotating chain,14,"Follow the ids: each application shares a phone, SIM or account with the next, between strangers in different cities."
+R40,"one branch, one odd amount",10,10 people from 10 cities ask for exactly 43100 rupees into branch IDIB0297877 on one day. No shared ids.
+R41,"two crews, one bridge",15,Crew one: one phone and two SIMs for 7 strangers. Crew two: one account for 8 strangers. One SIM from crew one appears once in crew two.
+R42,hidden in a shop's queue,5,"Same shop phone as many honest customers, but these 5 people with different surnames, half of them from other cities, are paid into two accounts, joined by a shared SIM within six days."
+R43,hidden in a shop's queue,7,"Same shop phone as many honest customers, but these 7 people with different surnames, half of them from other cities, are paid into two accounts, joined by a shared SIM within six days."
+R44,"one person, rewritten",5,"Same PIN, the same name in different spellings, and a birthday that is equal or one slip away, each time with a new phone, SIM and account."
+R45,"one branch, one odd amount",6,6 people from 6 cities ask for exactly 43200 rupees into branch UTIB0159731 on one day. No shared ids.
+R46,slow drip,6,"One payout account for 6 strangers in 6 different cities, about one a week or fortnight. A self-help group would share one PIN."

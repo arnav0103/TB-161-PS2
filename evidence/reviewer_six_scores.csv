@@ -1,0 +1,7 @@
+dataset,submitted_model,contest_baseline
+set_d1_easy,99.0,28.0
+set_d2_mixed,98.6,24.9
+set_d3_sneaky,98.0,15.7
+set_d4_noshared,98.1,0.0
+set_d5_lookalikes,89.3,21.3
+set_d6_all,99.1,18.7
